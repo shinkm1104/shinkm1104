@@ -89,7 +89,7 @@
 ## ✨ Activities
 
 - **NASA Space Apps Challenge 2025** — Team Participant
-- Hecate Project : Who Shines the Moonlight
+- LunarPath AI — Super-Resolution Lunar Navigation Simulator
   `Oct 2025`
 
 - **Chung-Ang University AI Startup Competition** — Team Participant  
