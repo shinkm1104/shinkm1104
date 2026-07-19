@@ -88,14 +88,15 @@
 
 ## ✨ Activities
 
-- **NASA Space Apps Challenge 2025** — Team Participant  
+- **NASA Space Apps Challenge 2025** — Team Participant
+- Hecate Project : Who Shines the Moonlight
   `Oct 2025`
 
 - **Chung-Ang University AI Startup Competition** — Team Participant  
   `Aug 2025`  
   AI-based virtual wedding dress try-on using personal photos
 
-- **Hyundai Mobis Electrification Paper Competition** — Participant  
+- **Hyundai Mobis Electrification Paper Competition** — Team Participant  
   Battery state-of-health prediction research
 
 ---
