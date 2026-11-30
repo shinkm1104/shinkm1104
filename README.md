@@ -5,9 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:88845797+shinkm1104@users.noreply.github.com">
-    <img src="https://img.shields.io/badge/Email-shinkm1104%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
   <a href="https://github.com/shinkm1104">
     <img src="https://img.shields.io/badge/GitHub-shinkm1104-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
@@ -58,6 +55,10 @@
 
 ## 💼 Work Experience
 
+- **AI Research & Operations Intern, IT Strategy — Smilegate**  
+  `Oct 2026 – Present`  
+  AI technology and AX case research, enterprise AI solution and internal AI portal operations, AI adoption guides
+
 - **Pipeline Technical Director, Westworld VFX R&D Team**  
   `Feb 2022 – Dec 2023`
 
@@ -66,7 +67,7 @@
 ## 🎓 Education
 
 - **M.S. in Applied Artificial Intelligence, Chung-Ang University**  
-  `Sep 2024 – Aug 2026 (Expected)`
+  `Sep 2024 – Aug 2026`
 
 - **B.S. in Multimedia Engineering, Dongguk University**  
   Double Major in Culture Technology  
@@ -81,7 +82,7 @@
 | **Vision AI Hyperparameter Optimization Automation — Hyundai Motor Group** | Nov 2024 – Dec 2025 | AI Systems / ML Engineer |
 | **Service Parts Demand Forecasting & Pricing Model — Daedong** | Sep 2025 – Dec 2025 | ML Engineer |
 | **New Store Location Decision Model — Shinsegae Food** | Mar 2026 – Jun 2026 | Data Scientist / ML Engineer |
-| **Remote Sensing Change Detection with Adaptive Frequency Masking** | Sep 2024 – Aug 2026 | AI Researcher |
+| **[Remote Sensing Change Detection with Adaptive Frequency Masking](https://github.com/shinkm1104/Change-Detection)** | Sep 2024 – Aug 2026 | AI Researcher |
 | **Battery State-of-Health Prediction — Hyundai Mobis Electrification Paper Competition** | Aug 2025 – Sep 2025 | AI Researcher |
 
 ---
